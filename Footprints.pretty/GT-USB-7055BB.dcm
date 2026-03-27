@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP GT-USB-7055BB
+D -40~+85 1 10,000 Cycles 16P 24V 5A 6.45mm Black Female Surface Mount,Vertical Type-C USB 2.0 SMD USB Connectors ROHS
+K
+F https://www.dg-switch.com/uploads/soft/231230/GT-USB-7055BB.pdf
+$ENDCMP
+#
+#End Doc Library

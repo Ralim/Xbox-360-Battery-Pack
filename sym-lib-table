@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MCP73123T-22SI_MF")(type "KiCad")(uri "${KIPRJMOD}/Footprints.pretty/MCP73123T-22SI_MF.kicad_sym")(options "")(descr ""))
+  (lib (name "GT-USB-7055BB")(type "KiCad")(uri "${KIPRJMOD}/Footprints.pretty/GT-USB-7055BB.kicad_sym")(options "")(descr ""))
+)
